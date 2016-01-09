@@ -11,6 +11,7 @@ Ideally, the workstations would be running a bare metal hypervisor to allow for 
 While I am not committed to VirtualBox, it does seem to be the VM environment with the best potential to allow a novice user to manage the VM image.  Once updated, these scripts can publish the VM image to a set of workstations. 
 
 
-Scripts:
+# Scripts:
+
 [setup_host_account.sh](https://github.com/glblackburn/virtual-box-management/blob/master/setup_host_account.sh)
 This script sets up the host account on a system to run running VM.  Given an admin username, this script will connect to the remote system, create a host user for the VM, and copy in ssh keys for remote connections.  This script establishes the user and ssh key setup to support publishing VM images to the remote system.
