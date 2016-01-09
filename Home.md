@@ -9,3 +9,8 @@ In my specific case, I have pushed VM images from VirtualBox running on both Mac
 Ideally, the workstations would be running a bare metal hypervisor to allow for more seamless boot to Windows.  If you have thoughts on a bare metal hypervisor that can either run VirtualBox images or now to convert VirtualBox images to the supported bare metal hypervisor, I am all ears.  This is an area needing research.
 
 While I am not committed to VirtualBox, it does seem to be the VM environment with the best potential to allow a novice user to manage the VM image.  Once updated, these scripts can publish the VM image to a set of workstations. 
+
+
+Scripts:
+[setup_host_account.sh](https://github.com/glblackburn/virtual-box-management/blob/master/setup_host_account.sh)
+
