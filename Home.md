@@ -13,4 +13,4 @@ While I am not committed to VirtualBox, it does seem to be the VM environment wi
 
 Scripts:
 [setup_host_account.sh](https://github.com/glblackburn/virtual-box-management/blob/master/setup_host_account.sh)
-
+This script sets up the host account on a system to run running VM.  Given an admin username, this script will connect to the remote system, create a host user for the VM, and copy in ssh keys for remote connections.  This script establishes the user and ssh key setup to support publishing VM images to the remote system.
